@@ -12,9 +12,9 @@ layout: ../../layouts/JaBaseLayout.astro
 
 ## News
 
-- [ASJ 2026](https://acoustics.jp/annualmeeting/program/) (金沢, 2026年9月) で2件の発表を行います。
+- [ASJ 2026](https://acoustics.jp/annualmeeting/program/) (金沢, 2026年9月) で2件の発表を行いました。
 
-- [YANS 2026](https://yans.anlp.jp/entry/yans2026) (仙台, 2026年8月) で2件の発表を行います。
+- [YANS 2026](https://yans.anlp.jp/entry/yans2026) (仙台, 2026年8月) で2件の発表を行いました。
 
 - 慶應義塾大学高道研究室の研究員に着任しました（2026年4月）。
 
