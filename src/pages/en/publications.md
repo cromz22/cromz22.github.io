@@ -99,6 +99,22 @@ layout: ../../layouts/EnBaseLayout.astro
 
 ## Domestic Conference (non peer-reviewed)
 
+- <u>清水 周一郎</u>, 高道 慎之介.
+  **SpeechPaperBench: エージェントによる音声研究再現のベンチマーク構築に向けた検討 (SpeechPaperBench: Towards a Benchmark Construction for Speech Research Reproduction by Agents)**.
+  _日本音響学会第156回（2026年秋季）研究発表会_, 2026.
+
+- 中田 陸斗, 三井 啓史, 中村 颯, <u>清水 周一郎</u>, 高道 慎之介, 中村 友彦, 山岡 洸瑛.
+  **2話者間位置における聞こえを再現するバーチャルマイクの提案と音源・視覚情報の影響の調査 (Proposal of a Virtual Microphone for Reproducing Auditory Perception at a Position Between Two Speakers and Investigation of the Effects of Sound Source and Visual Information)**.
+  _日本音響学会第156回（2026年秋季）研究発表会_, 2026.
+
+- <u>清水 周一郎</u>, 高道 慎之介.
+  **4者の会話における会話特性の分析 (An Analysis of Conversational Characteristics in Four-Party Conversations)**.
+  _第21回言語処理若手シンポジウム_, 2026.
+
+- Hidetaka Miura, Kanta Fukao, <u>Shuichiro Shimizu</u>, Shinnosuke Takamichi.
+  **LLMの日本語音象徴理解を測るベンチマーク構築に向けた検討 (Towards Benchmark Construction to Measure Japanese Sound Sybolism Understanding of LLMs)**.
+  _第21回言語処理若手シンポジウム_, 2026.
+
 - <u>Shuichiro Shimizu</u>, Chenhui Chu.
   **大規模言語モデルによる音声対話翻訳 (Speech Dialogue Translation using LLMs)**.
   In _言語処理学会 第32回年次大会 発表論文集 (Proceedings of the 32th Annual Meeting of the Association for Natural Language Processing)_, 2026.
