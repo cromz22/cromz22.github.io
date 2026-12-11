@@ -24,7 +24,7 @@ Should you wish to contact me, please use the email address listed on the CV.
 
 ## Links
 
-- [CV](/assets/CV_Shimizu_20260401.pdf)
+- [CV](/assets/CV_Shimizu_20261211.pdf)
 - [GitHub](https://github.com/cromz22)
 - [Google Scholar](https://scholar.google.com/citations?user=_YhqXyUAAAAJ)
 - [Hugging Face](https://huggingface.co/cromz22)
