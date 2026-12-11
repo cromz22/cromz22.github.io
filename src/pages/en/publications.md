@@ -6,6 +6,10 @@ layout: ../../layouts/EnBaseLayout.astro
 
 ## Journal
 
+- <u>Shuichiro Shimizu</u> and Chenhui Chu.
+  **LLMを用いたCascade方式の日英・英日音声対話翻訳におけるモデル設定と文脈情報に関する分析 (An Analysis of Model Configurations and Contextual Information in Japanese–English and English–Japanese Cascade Speech Dialogue Translation Using LLMs)**.
+  In _自然言語処理 (Journal of Natural Language Processing)_, Vol.34, No.1, 2027 (forthcoming).
+
 - Zhengdong Yang, <u>Shuichiro Shimizu</u>, Chenhui Chu, Sheng Li, and Sadao Kurohashi.
   **End-to-end Japanese-English Speech-to-text Translation with Spoken-to-Written Style Conversion**.
   In _自然言語処理 (Journal of Natural Language Processing)_, Vol.31, No.3, 2024.
@@ -20,7 +24,7 @@ layout: ../../layouts/EnBaseLayout.astro
 
 - Brian Yan, Qingzheng Wang, Matthew Wiesner, Anuj Diwan, Olga Iakovenko, Alex Polok, Injy Hamed, <u>Shuichiro Shimizu</u>, Iris Emerman, Thomas Hain, David R. Mortensen, Peter Viechnicki and Shinji Watanabe.
   **CS-YODAS: A Mined Dataset of In-the-Wild Code-Switched Speech**.
-  In _Proceedings of the 15th International Conference on Language Resources and Evaluation (LREC 2026)_, 2026.
+  In _Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)_, 2026.
     - [ACL Anthology](https://aclanthology.org/2026.lrec-1.456/)
     - [arXiv](https://arxiv.org/abs/2606.11514)
     - [Hugging Face Datasets](https://huggingface.co/datasets/byan/cs-yodas)
@@ -55,9 +59,10 @@ layout: ../../layouts/EnBaseLayout.astro
     - [ACL Anthology](https://aclanthology.org/2024.alvr-1.11/)
     - [arXiv](https://arxiv.org/abs/2401.09759)
 
-- Sirou Chen, Sakiko Yahata, <u>Shuichiro Shimizu</u>, Zhengdong Yang, Yihang Li, Chenhui Chu, and Sadao Kurohashi.
+- Sirou Chen\*, Sakiko Yahata\*, <u>Shuichiro Shimizu</u>\*, Zhengdong Yang, Yihang Li, Chenhui Chu, and Sadao Kurohashi.
   **MELD-ST: An Emotion-aware Speech Translation Dataset**.
   In _Findings of the Association for Computational Linguistics: ACL 2024_, 2024.
+  (\* Equal contribution.)
     - [ACL Anthology](https://aclanthology.org/2024.findings-acl.601/)
     - [arXiv](https://arxiv.org/abs/2405.13233)
     - [Hugging Face](https://huggingface.co/datasets/ku-nlp/MELD-ST)
@@ -115,12 +120,12 @@ layout: ../../layouts/EnBaseLayout.astro
   _第21回言語処理若手シンポジウム_, 2026.
 
 - Hidetaka Miura, Kanta Fukao, <u>Shuichiro Shimizu</u>, Shinnosuke Takamichi.
-  **LLMの日本語音象徴理解を測るベンチマーク構築に向けた検討 (Towards Benchmark Construction to Measure Japanese Sound Sybolism Understanding of LLMs)**.
+  **LLMの日本語音象徴理解を測るベンチマーク構築に向けた検討 (Towards a Benchmark for Evaluating Large Language Models’ Understanding of Japanese Sound Symbolism)**.
   _第21回言語処理若手シンポジウム_, 2026.
 
 - <u>Shuichiro Shimizu</u>, Chenhui Chu.
   **大規模言語モデルによる音声対話翻訳 (Speech Dialogue Translation using LLMs)**.
-  In _言語処理学会 第32回年次大会 発表論文集 (Proceedings of the 32th Annual Meeting of the Association for Natural Language Processing)_, 2026.
+  In _言語処理学会 第32回年次大会 発表論文集 (Proceedings of the 32nd Annual Meeting of the Association for Natural Language Processing)_, 2026.
     - [PDF (Ja)](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/C9-10.pdf)
 
 - <u>Shuichiro Shimizu</u>, Yin Jou Huang, Yugo Murawaki, and Chenhui Chu.

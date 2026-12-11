@@ -6,6 +6,10 @@ layout: ../../layouts/JaBaseLayout.astro
 
 ## 論文誌
 
+- <u>清水 周一郎</u>, Chenhui Chu.
+  **LLMを用いたCascade方式の日英・英日音声対話翻訳におけるモデル設定と文脈情報に関する分析**.
+  _自然言語処理_, Vol.34, No.1, 2027（掲載予定）.
+
 - Zhengdong Yang, <u>Shuichiro Shimizu</u>, Chenhui Chu, Sheng Li, and Sadao Kurohashi.
   **End-to-end Japanese-English Speech-to-text Translation with Spoken-to-Written Style Conversion**.
   _自然言語処理_, Vol.31, No.3, 2024.
@@ -20,7 +24,7 @@ layout: ../../layouts/JaBaseLayout.astro
 
 - Brian Yan, Qingzheng Wang, Matthew Wiesner, Anuj Diwan, Olga Iakovenko, Alex Polok, Injy Hamed, <u>Shuichiro Shimizu</u>, Iris Emerman, Thomas Hain, David R. Mortensen, Peter Viechnicki and Shinji Watanabe.
   **CS-YODAS: A Mined Dataset of In-the-Wild Code-Switched Speech**.
-  In _Proceedings of the 15th International Conference on Language Resources and Evaluation (LREC 2026)_, 2026.
+  In _Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)_, 2026.
     - [ACL Anthology](https://aclanthology.org/2026.lrec-1.456/)
     - [arXiv](https://arxiv.org/abs/2606.11514)
     - [Hugging Face Datasets](https://huggingface.co/datasets/byan/cs-yodas)
@@ -55,9 +59,10 @@ layout: ../../layouts/JaBaseLayout.astro
     - [ACL Anthology](https://aclanthology.org/2024.alvr-1.11/)
     - [arXiv](https://arxiv.org/abs/2401.09759)
 
-- Sirou Chen, Sakiko Yahata, <u>Shuichiro Shimizu</u>, Zhengdong Yang, Yihang Li, Chenhui Chu, and Sadao Kurohashi.
+- Sirou Chen\*, Sakiko Yahata\*, <u>Shuichiro Shimizu</u>\*, Zhengdong Yang, Yihang Li, Chenhui Chu, and Sadao Kurohashi.
   **MELD-ST: An Emotion-aware Speech Translation Dataset**.
   In _Findings of the Association for Computational Linguistics: ACL 2024_, 2024.
+  (\* Equal contribution.)
     - [ACL Anthology](https://aclanthology.org/2024.findings-acl.601/)
     - [arXiv](https://arxiv.org/abs/2405.13233)
     - [Hugging Face](https://huggingface.co/datasets/ku-nlp/MELD-ST)
